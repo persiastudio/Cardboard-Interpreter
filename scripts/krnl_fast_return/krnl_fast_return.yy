@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"krnl_fast_return",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"krnl_fast_return",
+  "parent":{
+    "name":"Kernel",
+    "path":"folders/Scripts/Kernel.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

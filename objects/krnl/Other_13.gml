@@ -1,0 +1,21 @@
+///@desc Disable Font effects
+font_enable_effects(fnt_micro5_14  , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_8b , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_9  , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_9b , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_10 , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_10b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_11 , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_11b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_12 , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_12b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_14 , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_14b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_16 , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_16b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_18 , false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_18b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_20b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_22b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_24b, false, {outlineEnable: false});
+font_enable_effects(fnt_carlito_28b, false, {outlineEnable: false});

@@ -1,0 +1,21 @@
+///@desc Font effects - First Enable
+font_enable_effects(fnt_micro5_14  , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_8b , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_9  , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_9b , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_10 , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_10b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_11 , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_11b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_12 , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_12b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_14 , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_14b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_16 , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_16b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_18 , true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_18b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_20b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_22b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_24b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});
+font_enable_effects(fnt_carlito_28b, true, {outlineEnable: true, outlineAlpha: 1, outlineDistance: 1, outlineColor: Outline});

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_text_processing",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_text_processing",
+  "parent":{
+    "name":"Function",
+    "path":"folders/Scripts/Function.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

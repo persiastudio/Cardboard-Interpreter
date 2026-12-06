@@ -1,0 +1,1 @@
+instance_create_depth(x + 572, y + 7, depth - 1, obj_closebutton, {context:2});
